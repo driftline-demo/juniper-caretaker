@@ -1,0 +1,9 @@
+# Clara: the Jira project of this repository, the specs it must respect,
+# and what Clara may write in Confluence (none | read-only | reports | living-doc).
+jira: OPS
+confluence:
+  space: JUNIPER
+  write: read-only
+  specs:
+    - page: "Operations runbook"
+      paths: ['**']
