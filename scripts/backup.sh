@@ -1,8 +1,8 @@
 #!/usr/bin/env bash
-# Dump the bookings database to a timestamped file and keep two weeks of backups.
+# Dump the bookings database to a timestamped file and keep one week of backups.
 set -euo pipefail
 BACKUP_DIR=/var/backups/juniper
-RETENTION_DAYS=14
+RETENTION_DAYS=7
 mkdir -p "$BACKUP_DIR"
 FILE="$BACKUP_DIR/bookings-$(date +%Y%m%d-%H%M%S).sql.gz"
 pg_dump --no-owner juniper_bookings | gzip > "$FILE"
